@@ -12,7 +12,6 @@ android {
         applicationId = "com.deepak.callshield"
         minSdk = 29
         targetSdk = 35
-
         versionCode = 3
         versionName = "3.0"
     }
